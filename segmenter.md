@@ -36,6 +36,9 @@ Clicked. (x, y, cur_obj) = (967, 954, 1)
 
 Since we have now informed at least one foreground and one background point, we can see the detected contour. We can verify that there are some broken pieces of ice surrounding our object of study that were incorrectly attributed to it. We can switch the bar back to 0 (background) and click on them - you don't have to click on the exact border, the finer contour should be detected.
 
+[[images/segmenter/2_ROI.png]]
+
+
 ```
 Clicked. (x, y, cur_obj) = (1156, 1200, 0)
 Clicked. (x, y, cur_obj) = (1154, 1170, 0)
@@ -45,6 +48,8 @@ Clicked. (x, y, cur_obj) = (1164, 1271, 0)
 ```
 
 After this, we define that the image was correctly segmented.
+
+[[images/segmenter/3_refinement.png]]
 
 We then press s (save) - this will save the largest contour (if the image has more than one, or an object with holes) - and q (quit). This will close the application.
 
