@@ -7,7 +7,7 @@ Contributions are welcome!
 Specific application usage:
 
 - Extraction of data from images
-    - **segmenter** - extracts contours from images data using manual input;
+    - **[segmenter](segmenter.md)** - extracts contours from images data using manual input;
     - **auto_segmenter** - extracts contours automatically from images or videos by using a configuration file of objects of interest;
     - **hsv** - allows for interactive visualization of HSV color spaces to create filters for auto_segmenter.
     - **cell_extraction** - extract information from the 2D+time datasets available at http://celltrackingchallenge.net/
