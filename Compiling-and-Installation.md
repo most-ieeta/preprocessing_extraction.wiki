@@ -1,5 +1,3 @@
-#Compiling and installation
-
 So far, these apps were only tested on Linux x64 systems; however the whole toolset used (libraries, building tools and use of standard c++) is system-agnostic and should work fine on other operating systems.
 
 ## Dependencies
