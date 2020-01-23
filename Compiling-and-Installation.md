@@ -44,8 +44,13 @@ This should create all the applications on the package on the build folder. You 
 
 1. Open a command line prompt and install OpenCV and Geos using vcpkg. Sample installation commands are:
 
-* vcpkg install OpenCV:x64-windows
+* vcpkg install OpenCV   
 * vcpkg install Geos
+
+If you are running 64-bits versions, then you should use:
+
+* vcpkg install OpenCV:x64-windows
+* vcpkg install Geos:x64-windows
 
 Note: if you miss this step, Visual Studio will suggest the install commands you should run when you generate the CMake Cache of your files. Such installation tips are presented when the CMakeLists.txt file is open.
 
